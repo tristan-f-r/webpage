@@ -25,6 +25,10 @@
 	});
 </script>
 
+<svelte:head>
+	<link rel="alternate" type="application/rss+xml" title="tristan" href="/rss.xml" />
+</svelte:head>
+
 <main>
 	<slot />
 </main>
